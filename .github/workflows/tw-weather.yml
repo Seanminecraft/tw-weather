@@ -10,6 +10,7 @@
 # v22.4 場館降雨地圖：img/rain/<場館>.png＋img/rain/manifest.json（每次 r10／full 都重畫）
 # v25 寒潮監測：data/coldsurge.json（scripts/coldsurge.py＋scripts/coldsurge_clim.json）
 # v23.0 強風／豪大雨／淹水警戒：data/hazard.json（scripts/tw_hazard.py；免金鑰）
+# v26 豪大雨圖資：img/heavyrain/（scripts/tw_heavyrain.py qpf1h；雷達 1 小時 QPF＋官方 QPF 48h）
 # v22.3 10 分鐘雨量：cron 每 10 分鐘（:07 :17 … :57；S3 約晚 6 分鐘上檔）。每次自己判斷要做什麼：
 #   full ＝ 新的整點（或空品還沒更新）→ 全部重做（和以前一樣）＋ r10
 #   r10  ＝ 整點已是最新、只有 10 分鐘雨量是新的 → 沿用上一版網站（Actions artifact）只重畫 r10m 兩張圖＋資料
@@ -42,6 +43,7 @@ jobs:
     outputs:
       skip: ${{ steps.quick.outputs.skip }}
       mode: ${{ steps.quick.outputs.mode }}
+      qpf_t: ${{ steps.heavyrain.outputs.qpf_t }}
     steps:
       - name: 取得程式碼
         uses: actions/checkout@v7
@@ -172,6 +174,22 @@ jobs:
           MPLBACKEND: Agg
         run: python scripts/tw_rainmap.py --out site
 
+      # 豪大雨：全台未來 1 小時雷達定量降雨（圖＋縣市／場館圖表）＋氣象署官方定量降水預報 48 小時 2×2 圖板
+      # 資料時間沒變就沿用上一版圖；輸出 img/heavyrain/（qpf1h.png/webp、cwa_qpf48.png/webp、manifest.json）
+      # 場館讀 Apps Script 試算表「場次行程」（secrets.DASH_SHEET_ID；沒設定就不畫場館）。失敗不影響其他步驟。
+      - name: 豪大雨圖資（雷達 1 小時 QPF＋官方 QPF）
+        id: heavyrain
+        if: steps.quick.outputs.skip != 'true'
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          CWA_API_KEY: ${{ secrets.CWA_API_KEY }}
+          DASH_SHEET_ID: ${{ secrets.DASH_SHEET_ID }}
+          MPLBACKEND: Agg
+        run: |
+          if [ -d prev ]; then python scripts/tw_heavyrain.py qpf1h --out site --prev-dir prev
+          else python scripts/tw_heavyrain.py qpf1h --out site; fi
+
       # 日本場館：沿用既有更新節奏，無新排程、套件或金鑰。
       - name: Comiket 日本場館（JMA XML + RJTT METAR）
         if: steps.quick.outputs.skip != 'true'
@@ -232,3 +250,19 @@ jobs:
       - name: 部署到 GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      # 發布後檢查：線上 img/heavyrain/manifest.json 的雷達資料時間要等於這次產生的（GitHub Pages 偶爾會停在舊版）
+      - name: 發布後檢查（豪大雨圖資是否上線）
+        if: needs.build.outputs.qpf_t != ''
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          WANT: ${{ needs.build.outputs.qpf_t }}
+          URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for i in 1 2 3 4 5 6 7 8; do
+            sleep 20
+            GOT=$(curl -fsSL "${URL%/}/img/heavyrain/manifest.json?t=$(date +%s)" | python3 -c 'import json,sys; print(json.load(sys.stdin)["qpf1h"]["t"])' 2>/dev/null || true)
+            if [ "$GOT" = "$WANT" ]; then echo "✅ 線上已是 $WANT"; exit 0; fi
+          done
+          echo "::warning::GitHub Pages 線上豪大雨圖資仍是「${GOT:-讀不到}」，不是剛發布的 $WANT（可能是 Pages 停滯）"
