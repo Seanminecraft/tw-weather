@@ -1,0 +1,103 @@
+{
+ "version": "heavyrain 1.0",
+ "run": "2026-12-05T00:00Z",
+ "generated": "2026-12-05T17:40:07+08:00",
+ "status": {
+  "gfs": "ok",
+  "icon": "ok",
+  "ifs": "ok",
+  "aifs": "ok",
+  "cwa": "ok"
+ },
+ "points": [
+  "CMA GRAPES",
+  "JMA GSM",
+  "KMA GDPS",
+  "UKMO 10km"
+ ],
+ "models": {
+  "ifs": {
+   "png": "model_ifs.png",
+   "webp": "model_ifs.webp",
+   "name": "ECMWF IFS"
+  },
+  "aifs": {
+   "png": "model_aifs.png",
+   "webp": "model_aifs.webp",
+   "name": "ECMWF AIFS"
+  },
+  "gfs": {
+   "png": "model_gfs.png",
+   "webp": "model_gfs.webp",
+   "name": "NOAA GFS"
+  },
+  "icon": {
+   "png": "model_icon.png",
+   "webp": "model_icon.webp",
+   "name": "DWD ICON"
+  },
+  "cwa": {
+   "png": "model_cwa.png",
+   "webp": "model_cwa.webp",
+   "name": "氣象署全球模式"
+  }
+ },
+ "venues": [
+  {
+   "code": "huabo",
+   "name": "花博爭艷館",
+   "start": "2026-12-05 11:00",
+   "event": "G-EIGHT 遊戲展"
+  },
+  {
+   "code": "underground",
+   "name": "台北地下街",
+   "start": "2026-12-05 12:00",
+   "event": "黑雪狐★二手演藝圈主題市集 第2屆 #二手演藝圈Only"
+  },
+  {
+   "code": "nangang",
+   "name": "南港展覽館",
+   "start": "2026-12-06 10:30",
+   "event": "極光創漫祭"
+  },
+  {
+   "code": "pier2",
+   "name": "駁二藝術特區",
+   "start": "2026-12-06 10:30",
+   "event": "2026 高雄駁二動漫祭 FFK19"
+  },
+  {
+   "code": "idealspace",
+   "name": "理想間",
+   "start": "2026-12-06 12:00",
+   "event": "BLUMP!!胖楽会 2nd"
+  },
+  {
+   "code": "culturepark_tc",
+   "name": "文化部文化資產園區",
+   "start": "2026-12-12 10:00",
+   "event": "蓬山有約 雲海相逢-劍三場內ONLY"
+  },
+  {
+   "code": "ntu",
+   "name": "台大綜合體育館",
+   "start": "2026-12-12 10:30",
+   "event": "CWT-74《台北場》"
+  },
+  {
+   "code": "formosa_blvd",
+   "name": "美麗島站",
+   "start": "2026-12-12 12:00",
+   "event": "高捷冬漫祭12月場"
+  }
+ ],
+ "compare": {
+  "png": "compare.png",
+  "webp": "compare.webp"
+ },
+ "venue_chart": {
+  "png": "venues.png",
+  "webp": "venues.webp"
+ }
+}
