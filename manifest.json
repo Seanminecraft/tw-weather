@@ -1,0 +1,98 @@
+{
+ "version": "heavyrain 1.0",
+ "run": "2026-12-12T00:00Z",
+ "generated": "2026-12-12T18:45:20+08:00",
+ "status": {
+  "gfs": "ok",
+  "aifs": "ok",
+  "ifs": "ok",
+  "cwa": "氣象署全球模式目前是 20261212 0600 起報，不是本輪",
+  "icon": "ok"
+ },
+ "points": [
+  "CMA GRAPES",
+  "JMA GSM",
+  "KMA GDPS",
+  "UKMO 10km"
+ ],
+ "models": {
+  "ifs": {
+   "png": "model_ifs.png",
+   "webp": "model_ifs.webp",
+   "name": "ECMWF IFS"
+  },
+  "aifs": {
+   "png": "model_aifs.png",
+   "webp": "model_aifs.webp",
+   "name": "ECMWF AIFS"
+  },
+  "gfs": {
+   "png": "model_gfs.png",
+   "webp": "model_gfs.webp",
+   "name": "NOAA GFS"
+  },
+  "icon": {
+   "png": "model_icon.png",
+   "webp": "model_icon.webp",
+   "name": "DWD ICON"
+  }
+ },
+ "venues": [
+  {
+   "code": "culturepark_tc",
+   "name": "文化部文化資產園區",
+   "start": "2026-12-13 10:00",
+   "event": "蓬山有約 雲海相逢-劍三場內ONLY"
+  },
+  {
+   "code": "ntu",
+   "name": "台大綜合體育館",
+   "start": "2026-12-13 10:30",
+   "event": "CWT-74《台北場》"
+  },
+  {
+   "code": "formosa_blvd",
+   "name": "美麗島站",
+   "start": "2026-12-13 12:00",
+   "event": "高捷冬漫祭12月場"
+  },
+  {
+   "code": "shuxin",
+   "name": "樹心會館",
+   "start": "2026-12-19 10:30",
+   "event": "《JOJO的奇妙冒險－黃金軌跡 The Golden Trajectory》"
+  },
+  {
+   "code": "kh_station",
+   "name": "高雄車站",
+   "start": "2026-12-19 12:00",
+   "event": "KACG2高雄動漫城｜12月真冬場"
+  },
+  {
+   "code": "tainan_ecc",
+   "name": "大臺南會展中心",
+   "start": "2026-12-20 10:30",
+   "event": "皮諾丘的夢之旅04 台南娃場"
+  },
+  {
+   "code": "fcu",
+   "name": "逢甲大學",
+   "start": "2026-12-25 10:30",
+   "event": "2026 CCF動漫盛典 12月場"
+  },
+  {
+   "code": "ksu",
+   "name": "崑山科技大學",
+   "start": "2026-12-26 00:00",
+   "event": "崑山夢工廠 K.F.C. 06"
+  }
+ ],
+ "compare": {
+  "png": "compare.png",
+  "webp": "compare.webp"
+ },
+ "venue_chart": {
+  "png": "venues.png",
+  "webp": "venues.webp"
+ }
+}
