@@ -1,0 +1,98 @@
+{
+ "version": "heavyrain 1.0",
+ "run": "2026-12-19T00:00Z",
+ "generated": "2026-12-19T22:38:42+08:00",
+ "status": {
+  "gfs": "ok",
+  "cwa": "氣象署全球模式目前是 20261219 0600 起報，不是本輪",
+  "aifs": "ok",
+  "icon": "ok",
+  "ifs": "ok"
+ },
+ "points": [
+  "CMA GRAPES",
+  "JMA GSM",
+  "KMA GDPS",
+  "UKMO 10km"
+ ],
+ "models": {
+  "ifs": {
+   "png": "model_ifs.png",
+   "webp": "model_ifs.webp",
+   "name": "ECMWF IFS"
+  },
+  "aifs": {
+   "png": "model_aifs.png",
+   "webp": "model_aifs.webp",
+   "name": "ECMWF AIFS"
+  },
+  "gfs": {
+   "png": "model_gfs.png",
+   "webp": "model_gfs.webp",
+   "name": "NOAA GFS"
+  },
+  "icon": {
+   "png": "model_icon.png",
+   "webp": "model_icon.webp",
+   "name": "DWD ICON"
+  }
+ },
+ "venues": [
+  {
+   "code": "tainan_ecc",
+   "name": "大臺南會展中心",
+   "start": "2026-12-20 10:30",
+   "event": "皮諾丘的夢之旅04 台南娃場"
+  },
+  {
+   "code": "kh_station",
+   "name": "高雄車站",
+   "start": "2026-12-20 12:00",
+   "event": "KACG2高雄動漫城｜12月真冬場"
+  },
+  {
+   "code": "fcu",
+   "name": "逢甲大學",
+   "start": "2026-12-25 10:30",
+   "event": "2026 CCF動漫盛典 12月場"
+  },
+  {
+   "code": "ksu",
+   "name": "崑山科技大學",
+   "start": "2026-12-26 00:00",
+   "event": "崑山夢工廠 K.F.C. 06"
+  },
+  {
+   "code": "ntsus",
+   "name": "國立臺灣體育運動大學體育館",
+   "start": "2026-12-26 10:30",
+   "event": "CHAIN REACTION─煙叉ONLY"
+  },
+  {
+   "code": "unmatched_so3wen",
+   "name": "嶺東科技大學聖益樓",
+   "start": "2026-12-29 13:00",
+   "event": "貓霧出道祭"
+  },
+  {
+   "code": "skm_zuoying",
+   "name": "新光三越高雄左營店本館",
+   "start": "2027-01-01 12:00",
+   "event": "動漫啟航 - 次元巡航祭"
+  },
+  {
+   "code": "hakka_park",
+   "name": "客家文化主題公園",
+   "start": "2027-01-09 10:30",
+   "event": "蔚藍檔案 Only7"
+  }
+ ],
+ "compare": {
+  "png": "compare.png",
+  "webp": "compare.webp"
+ },
+ "venue_chart": {
+  "png": "venues.png",
+  "webp": "venues.webp"
+ }
+}
