@@ -1,0 +1,98 @@
+{
+ "version": "heavyrain 1.0",
+ "run": "2026-12-26T00:00Z",
+ "generated": "2026-12-26T23:15:55+08:00",
+ "status": {
+  "gfs": "ok",
+  "icon": "ok",
+  "cwa": "氣象署全球模式目前是 20261226 0600 起報，不是本輪",
+  "ifs": "ok",
+  "aifs": "ok"
+ },
+ "points": [
+  "CMA GRAPES",
+  "JMA GSM",
+  "KMA GDPS",
+  "UKMO 10km"
+ ],
+ "models": {
+  "ifs": {
+   "png": "model_ifs.png",
+   "webp": "model_ifs.webp",
+   "name": "ECMWF IFS"
+  },
+  "aifs": {
+   "png": "model_aifs.png",
+   "webp": "model_aifs.webp",
+   "name": "ECMWF AIFS"
+  },
+  "gfs": {
+   "png": "model_gfs.png",
+   "webp": "model_gfs.webp",
+   "name": "NOAA GFS"
+  },
+  "icon": {
+   "png": "model_icon.png",
+   "webp": "model_icon.webp",
+   "name": "DWD ICON"
+  }
+ },
+ "venues": [
+  {
+   "code": "ksu",
+   "name": "崑山科技大學",
+   "start": "2026-12-26 00:00",
+   "event": "崑山夢工廠 K.F.C. 06"
+  },
+  {
+   "code": "ntsus",
+   "name": "國立臺灣體育運動大學體育館",
+   "start": "2026-12-27 10:30",
+   "event": "Fighting 運動主題創作交流會"
+  },
+  {
+   "code": "unmatched_so3wen",
+   "name": "嶺東科技大學聖益樓",
+   "start": "2026-12-29 13:00",
+   "event": "貓霧出道祭"
+  },
+  {
+   "code": "skm_zuoying",
+   "name": "新光三越高雄左營店本館",
+   "start": "2027-01-01 12:00",
+   "event": "動漫啟航 - 次元巡航祭"
+  },
+  {
+   "code": "hakka_park",
+   "name": "客家文化主題公園",
+   "start": "2027-01-09 10:30",
+   "event": "蔚藍檔案 Only7"
+  },
+  {
+   "code": "qiaotou",
+   "name": "橋頭糖廠",
+   "start": "2027-01-09 11:00",
+   "event": "🍓CFS02互動寫真展《高雄場》"
+  },
+  {
+   "code": "underground",
+   "name": "台北地下街",
+   "start": "2027-01-09 12:00",
+   "event": "漫漫玩第十五回合"
+  },
+  {
+   "code": "unmatched_1f2nhrb",
+   "name": "衛武營都會公園",
+   "start": "2027-01-16 00:00",
+   "event": "Cosplay 野餐派對 懷舊場 - 重返2017年"
+  }
+ ],
+ "compare": {
+  "png": "compare.png",
+  "webp": "compare.webp"
+ },
+ "venue_chart": {
+  "png": "venues.png",
+  "webp": "venues.webp"
+ }
+}
