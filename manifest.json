@@ -1,0 +1,98 @@
+{
+ "version": "heavyrain 1.0",
+ "run": "2027-01-02T00:00Z",
+ "generated": "2027-01-02T23:49:42+08:00",
+ "status": {
+  "gfs": "ok",
+  "cwa": "氣象署全球模式目前是 20270102 0600 起報，不是本輪",
+  "icon": "ok",
+  "aifs": "ok",
+  "ifs": "ok"
+ },
+ "points": [
+  "CMA GRAPES",
+  "JMA GSM",
+  "KMA GDPS",
+  "UKMO 10km"
+ ],
+ "models": {
+  "ifs": {
+   "png": "model_ifs.png",
+   "webp": "model_ifs.webp",
+   "name": "ECMWF IFS"
+  },
+  "aifs": {
+   "png": "model_aifs.png",
+   "webp": "model_aifs.webp",
+   "name": "ECMWF AIFS"
+  },
+  "gfs": {
+   "png": "model_gfs.png",
+   "webp": "model_gfs.webp",
+   "name": "NOAA GFS"
+  },
+  "icon": {
+   "png": "model_icon.png",
+   "webp": "model_icon.webp",
+   "name": "DWD ICON"
+  }
+ },
+ "venues": [
+  {
+   "code": "skm_zuoying",
+   "name": "新光三越高雄左營店本館",
+   "start": "2027-01-03 12:00",
+   "event": "動漫啟航 - 次元巡航祭"
+  },
+  {
+   "code": "hakka_park",
+   "name": "客家文化主題公園",
+   "start": "2027-01-09 10:30",
+   "event": "蔚藍檔案 Only7"
+  },
+  {
+   "code": "qiaotou",
+   "name": "橋頭糖廠",
+   "start": "2027-01-09 11:00",
+   "event": "🍓CFS02互動寫真展《高雄場》"
+  },
+  {
+   "code": "underground",
+   "name": "台北地下街",
+   "start": "2027-01-09 12:00",
+   "event": "漫漫玩第十五回合"
+  },
+  {
+   "code": "unmatched_1f2nhrb",
+   "name": "衛武營都會公園",
+   "start": "2027-01-16 00:00",
+   "event": "Cosplay 野餐派對 懷舊場 - 重返2017年"
+  },
+  {
+   "code": "longshan",
+   "name": "龍山文創基地",
+   "start": "2027-01-16 11:00",
+   "event": "野狼祭 BEASTORIA"
+  },
+  {
+   "code": "kh_station",
+   "name": "高雄車站",
+   "start": "2027-01-16 12:00",
+   "event": "黑雪狐★高雄場 二手ACG市集 第5屆"
+  },
+  {
+   "code": "nangang",
+   "name": "南港展覽館",
+   "start": "2027-01-21 10:00",
+   "event": "2027台北國際電玩展"
+  }
+ ],
+ "compare": {
+  "png": "compare.png",
+  "webp": "compare.webp"
+ },
+ "venue_chart": {
+  "png": "venues.png",
+  "webp": "venues.webp"
+ }
+}
